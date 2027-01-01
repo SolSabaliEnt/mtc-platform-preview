@@ -1,5 +1,3 @@
 # MTC Preview
 
-Automatically published from the private MTC source repository.
-
-Do not edit generated files here.
+Manually published compiled browser assets from the private MTC source.
